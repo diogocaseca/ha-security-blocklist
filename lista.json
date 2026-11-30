@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-30",
   "itens": [
     {
       "id": "hacs-0xalon-tami4edge-a5a555",
@@ -567,6 +567,18 @@
       "adicionado_em": "2026-11-13"
     },
     {
+      "id": "hacs-beat-yt-hydropeak-ha-926648",
+      "github": "Beat-YT/hydropeak-ha",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Repository is archived",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/15130"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
+    },
+    {
       "id": "hacs-benleb-ad-batterycheck-114eb0",
       "github": "benleb/ad-batterycheck",
       "nivel": "media",
@@ -1057,6 +1069,18 @@
       ],
       "fonte": "hacs",
       "adicionado_em": "2026-11-13"
+    },
+    {
+      "id": "hacs-ciejer-metservice-weathe-92ed71",
+      "github": "ciejer/metservice-weather",
+      "nivel": "aviso",
+      "categoria": "removido",
+      "motivo": "Removido da lista padrão do HACS: Repository has moved to nagelm/metservice-weather",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/12528"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
     },
     {
       "id": "hacs-cjaliaga-home-assistant-0d6491",
@@ -1597,6 +1621,18 @@
       ],
       "fonte": "hacs",
       "adicionado_em": "2026-11-13"
+    },
+    {
+      "id": "hacs-custom-components-gpodde-66d80a",
+      "github": "custom-components/gpodder",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Repository is archived",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/15130"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
     },
     {
       "id": "hacs-custom-components-grocy-32c34b",
@@ -2667,6 +2703,30 @@
       "adicionado_em": "2026-11-13"
     },
     {
+      "id": "hacs-fondberg-spotcast-66be58",
+      "github": "fondberg/spotcast",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Abandoned, maintained fork at Mincka/spotcast",
+      "evidencias": [
+        "https://github.com/Mincka/spotcast"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
+    },
+    {
+      "id": "hacs-freakshock88-hass-popula-33e2f9",
+      "github": "freakshock88/hass-populartimes",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Repository is archived",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/15130"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
+    },
+    {
       "id": "hacs-fred-oranje-rituals-geni-7309d2",
       "github": "fred-oranje/rituals-genie",
       "nivel": "aviso",
@@ -3079,7 +3139,7 @@
       "github": "hudsonbrendon/HA-drivvo",
       "nivel": "aviso",
       "categoria": "removido",
-      "motivo": "Removido da lista padrão do HACS: Repository no longer exists",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
       "evidencias": [
         "https://github.com/hacs/default/pull/12140"
       ],
@@ -3135,11 +3195,35 @@
       "adicionado_em": "2026-11-13"
     },
     {
+      "id": "hacs-ikb42-homeassistant-ligh-ece6fe",
+      "github": "ikb42/homeassistant-lightwave2",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Deprecated and archived by the owner; superseded by LightwaveSmartHome/homeassistant-lightwave-smart",
+      "evidencias": [
+        "https://github.com/LightwaveSmartHome/homeassistant-lightwave-smart/blob/master/docs/migrating-from-lightwave2.md"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
+    },
+    {
+      "id": "hacs-iluvdata-liebherr-c15e0c",
+      "github": "iluvdata/liebherr",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Repository is archived",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/15130"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
+    },
+    {
       "id": "hacs-imbuzi-meteo-france-weat-af1d5d",
       "github": "Imbuzi/meteo-france-weather-card",
       "nivel": "aviso",
       "categoria": "removido",
-      "motivo": "Removido da lista padrão do HACS: Repository no longer exists",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
       "evidencias": [
         "https://github.com/hacs/default/pull/12140"
       ],
@@ -3231,6 +3315,18 @@
       "adicionado_em": "2026-11-13"
     },
     {
+      "id": "hacs-jampez77-evri-140630",
+      "github": "jampez77/Evri",
+      "nivel": "aviso",
+      "categoria": "removido",
+      "motivo": "Removido da lista padrão do HACS: No activity in the repository since October 2024; replaced by ha-parcel-integrations/ha-evri",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/12164"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
+    },
+    {
       "id": "hacs-jcgoette-weight-gurus-ho-4d6cdd",
       "github": "jcgoette/weight_gurus_homeassistant",
       "nivel": "aviso",
@@ -3289,6 +3385,30 @@
       ],
       "fonte": "hacs",
       "adicionado_em": "2026-11-13"
+    },
+    {
+      "id": "hacs-jimmybonesde-envertech-l-1ea91b",
+      "github": "jimmybonesde/Envertech_local",
+      "nivel": "aviso",
+      "categoria": "removido",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/14779"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
+    },
+    {
+      "id": "hacs-jimmybonesde-envertech-s-bddcaa",
+      "github": "jimmybonesde/envertech_solar",
+      "nivel": "aviso",
+      "categoria": "removido",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/14779"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
     },
     {
       "id": "hacs-jm-cook-ha-havvarsel-735a40",
@@ -3421,6 +3541,18 @@
       ],
       "fonte": "hacs",
       "adicionado_em": "2026-11-13"
+    },
+    {
+      "id": "hacs-kalanda-homeassistant-ae-75ceb3",
+      "github": "kalanda/homeassistant-aemet-sensor",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Repository is archived",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/15130"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
     },
     {
       "id": "hacs-kaluzaburza-hoymiles-hit-70954f",
@@ -4083,6 +4215,18 @@
       "adicionado_em": "2026-11-13"
     },
     {
+      "id": "hacs-mpopovych-thinkhome-ha-l-14c2aa",
+      "github": "mpopovych-thinkhome/ha-larnitech",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Repository is archived",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/15130"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
+    },
+    {
       "id": "hacs-mr-groch-ha-emulated-col-d2d752",
       "github": "Mr-Groch/HA-Emulated-Color-Temp-Light",
       "nivel": "aviso",
@@ -4093,6 +4237,18 @@
       ],
       "fonte": "hacs",
       "adicionado_em": "2026-11-13"
+    },
+    {
+      "id": "hacs-mrbearpresident-jbl-soun-a95df6",
+      "github": "MrBearPresident/JBL_Soundbar",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Repository is archived",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/15130"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
     },
     {
       "id": "hacs-msekoranja-emsc-hacs-rep-e7d5c3",
@@ -4171,7 +4327,7 @@
       "github": "myTselection/bibliotheek_be",
       "nivel": "aviso",
       "categoria": "removido",
-      "motivo": "Removido da lista padrão do HACS: Repository no longer exists",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
       "evidencias": [
         "https://github.com/hacs/integration/issues/5468"
       ],
@@ -4503,6 +4659,18 @@
       "adicionado_em": "2026-11-13"
     },
     {
+      "id": "hacs-notf0und-hass-hume-ai-tt-51fb2b",
+      "github": "notf0und/hass-hume-ai-tts",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Repository is archived",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/15130"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
+    },
+    {
       "id": "hacs-ntilley905-faastatus-53810b",
       "github": "ntilley905/faastatus",
       "nivel": "aviso",
@@ -4519,7 +4687,7 @@
       "github": "ohheyrj/home-assistant-aws-codepipeline",
       "nivel": "aviso",
       "categoria": "removido",
-      "motivo": "Removido da lista padrão do HACS: Repository no longer exists",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
       "evidencias": [
         "https://github.com/hacs/default/pull/12140"
       ],
@@ -4591,7 +4759,7 @@
       "github": "OtisPresley/snmp-switch-manager-card",
       "nivel": "aviso",
       "categoria": "removido",
-      "motivo": "Removido da lista padrão do HACS: Repository no longer exists",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
       "evidencias": [
         "https://github.com/hacs/default/pull/12526"
       ],
@@ -5103,6 +5271,18 @@
       "adicionado_em": "2026-11-13"
     },
     {
+      "id": "hacs-redpomodoro-fronius-modb-a44027",
+      "github": "redpomodoro/fronius_modbus",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Abandoned, maintained fork at callifo/fronius_modbus",
+      "evidencias": [
+        "https://github.com/callifo/fronius_modbus"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
+    },
+    {
       "id": "hacs-regulad-hass-lacrossevie-f05e0c",
       "github": "regulad/hass-lacrosseview",
       "nivel": "aviso",
@@ -5191,7 +5371,7 @@
       "github": "rknightion/kiosker-ha",
       "nivel": "aviso",
       "categoria": "removido",
-      "motivo": "Removido da lista padrão do HACS: Repository no longer exists",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
       "evidencias": [
         "https://github.com/hacs/default/pull/12140"
       ],
@@ -5233,6 +5413,18 @@
       ],
       "fonte": "hacs",
       "adicionado_em": "2026-11-13"
+    },
+    {
+      "id": "hacs-robmarkcole-hass-amazon-8592f7",
+      "github": "robmarkcole/HASS-amazon-rekognition",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Repository is archived",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/15130"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
     },
     {
       "id": "hacs-robmarkcole-hass-deepsta-5e912d",
@@ -5511,6 +5703,18 @@
       "adicionado_em": "2026-11-13"
     },
     {
+      "id": "hacs-samspade21-vacasa-ha-bf2e3e",
+      "github": "samspade21/vacasa-ha",
+      "nivel": "aviso",
+      "categoria": "abandonado",
+      "motivo": "Removido da lista padrão do HACS: Repository is archived",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/15130"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
+    },
+    {
       "id": "hacs-santobert-ha-updateclima-313903",
       "github": "Santobert/HA-UpdateClimate",
       "nivel": "aviso",
@@ -5539,7 +5743,7 @@
       "github": "seadillpicklerooster/hass-lea-amp",
       "nivel": "aviso",
       "categoria": "removido",
-      "motivo": "Removido da lista padrão do HACS: Repository no longer exists",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
       "evidencias": [
         "https://github.com/hacs/default/pull/12140"
       ],
@@ -5599,7 +5803,7 @@
       "github": "shpongledsummer/atmospheric-weather-card",
       "nivel": "aviso",
       "categoria": "removido",
-      "motivo": "Removido da lista padrão do HACS: Repository no longer exists",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
       "evidencias": [
         "https://github.com/hacs/integration/issues/5344"
       ],
@@ -5683,7 +5887,7 @@
       "github": "smarthomeblack/npc",
       "nivel": "aviso",
       "categoria": "removido",
-      "motivo": "Removido da lista padrão do HACS: Repository no longer exists",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
       "evidencias": [
         "https://github.com/hacs/default/pull/12140"
       ],
@@ -5695,7 +5899,7 @@
       "github": "smarthomeblack/zalo_bot",
       "nivel": "aviso",
       "categoria": "removido",
-      "motivo": "Removido da lista padrão do HACS: Repository no longer exists",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
       "evidencias": [
         "https://github.com/hacs/default/pull/12140"
       ],
@@ -5787,6 +5991,18 @@
       "adicionado_em": "2026-11-13"
     },
     {
+      "id": "hacs-swartjean-ha-seedboxes-c-8f0969",
+      "github": "swartjean/ha-seedboxes-cc",
+      "nivel": "aviso",
+      "categoria": "removido",
+      "motivo": "Removido da lista padrão do HACS: Replaced by oOBenjaminOo/ha-seedboxes-cc (same domain, no release since 2021, login no longer works)",
+      "evidencias": [
+        "https://github.com/hacs/default/pull/13034"
+      ],
+      "fonte": "hacs",
+      "adicionado_em": "2026-11-30"
+    },
+    {
       "id": "hacs-sxdjt-ha-temperature-hea-8af51a",
       "github": "sxdjt/ha-temperature-heatmap",
       "nivel": "aviso",
@@ -5827,7 +6043,7 @@
       "github": "teamsuperpanda/local_intesis",
       "nivel": "aviso",
       "categoria": "removido",
-      "motivo": "Removido da lista padrão do HACS: Repository no longer exists",
+      "motivo": "Removido da lista padrão do HACS: Repository no longer exists, the author's GitHub account has been removed",
       "evidencias": [
         "https://github.com/hacs/default/pull/12140"
       ],
